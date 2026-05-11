@@ -1,0 +1,88 @@
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+}
+
+.bg {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(circle at top, #1e1b4b, #0a0a0a);
+  overflow: hidden;
+  position: relative;
+}
+
+
+/* Glass card */
+.card {
+  width: 380px;
+  padding: 30px;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(15px);
+  border: 1px solid rgba(255,255,255,0.1);
+  color: white;
+  text-align: center;
+  z-index: 2;
+}
+
+h1 {
+  margin-bottom: 10px;
+}
+
+.wallet {
+  font-size: 12px;
+  opacity: 0.7;
+  margin-bottom: 20px;
+  word-break: break-all;
+}
+
+/* Buttons */
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+button:first-of-type {
+  background: linear-gradient(135deg, #6366f1, #3b82f6);
+  color: white;
+}
+
+button:last-of-type {
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  color: white;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+button:disabled {
+  opacity: 0.5;
+}
+
+/* Stats */
+.stats {
+  margin-top: 20px;
+  text-align: left;
+}
+
+.stats p {
+  background: rgba(255,255,255,0.05);
+  padding: 10px;
+  border-radius: 10px;
+  margin: 8px 0;
+}
+
+.stats span {
+  float: right;
+  font-weight: bold;
+  color: #facc15;
+}
